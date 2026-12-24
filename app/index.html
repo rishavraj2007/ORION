@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#071220"><title>ORION Connect</title><link rel="stylesheet" href="/style.css"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.png"><script defer src="/app.js"></script></head>
+<body><main><header><strong>ORION</strong><span id="status">Connecting</span></header>
+<section id="locked"><div class="orb"></div><h1>Pair your phone</h1><p>Connect to Tailscale, then scan the QR code in ORION Connect on your laptop. Use Chrome to open the link.</p></section>
+<div id="private" hidden>
+<section id="home"><div class="hero"><div class="orb"></div><small>WINDOWS • PRIVATE LINK</small><h1>Your laptop</h1><p id="stats"></p></div>
+<div class="row"><button data-go="chat">Ask ORION <b>↗</b></button><button id="newnote">Quick note <b>+</b></button></div>
+<h2>Open tasks</h2><form id="addtask"><input placeholder="Add a task on your laptop" aria-label="Task" maxlength="500" required><button>Add</button></form><ul id="tasks"></ul>
+</section>
+<section id="chat" hidden><h1>Ask ORION</h1><p>Auto checks battery, storage, tasks and notes, then routes other questions to a local model. Chat remembers up to three recent AI exchanges in this tab.</p><select id="model" aria-label="Local model"><option>Auto</option><option>Gemma</option><option>Nemotron</option></select> <button id="clearChat">Clear chat</button><div id="messages"></div><form id="ask"><textarea placeholder="Ask your laptop…" aria-label="Question" maxlength="1500" rows="3" required></textarea><button>Ask</button></form></section>
+<section id="notes" hidden><h1>Notes</h1><p>Saved to your laptop’s ORION organizer.</p><form id="addnote"><textarea placeholder="Capture an idea…" aria-label="Note" rows="3" maxlength="500" required></textarea><button>Save</button></form><ul id="list"></ul></section>
+<section id="settings" hidden><h1>Connection</h1><p>This browser stays paired across laptop restarts. Pairing renews automatically and expires after 180 days of inactivity. Disconnect to forget this phone.</p><p>For a home screen shortcut, open Chrome’s menu and tap Add to Home screen. If Chrome opens a separate app, you may need to pair again in that browser.</p><button id="refresh">Refresh laptop data</button><button id="logout">Disconnect phone</button></section>
+<nav><button data-go="home">Home</button><button data-go="chat">Chat</button><button data-go="notes">Notes</button><button data-go="settings">Link</button></nav></div>
+<div id="notice" role="status" hidden></div></main></body></html>
